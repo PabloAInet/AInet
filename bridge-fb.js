@@ -337,7 +337,7 @@ async function poradna(psid, text) {
 
 
 /* ---------- Chat na webu (stejná poradna jako Messenger) ---------- */
-const WEB_ORIGINS = (process.env.WEB_ORIGINS || "https://pabloainet.github.io").split(",").map(s => s.trim()).filter(Boolean);
+const WEB_ORIGINS = (process.env.WEB_ORIGINS || "https://ditl.aiduo.cz,https://pabloainet.github.io").split(",").map(s => s.trim()).filter(Boolean);
 const webLimit = new Map(); // ip → { n, t }
 function webPrilisRychle(ip) {
   const now = Date.now(), w = webLimit.get(ip);

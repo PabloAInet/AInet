@@ -17,7 +17,7 @@ import unicodedata
 
 import openpyxl
 
-WEB = "https://pabloainet.github.io/AInet/souhlasy/"
+WEB = "https://ditl.aiduo.cz/souhlasy/"
 VOLANI_ZAPNUTO = False  # až bude asistent volat, doplní se věta o hovoru
 
 DEN = ["v pondělí", "v úterý", "ve středu", "ve čtvrtek", "v pátek", "v sobotu", "v neděli"]
